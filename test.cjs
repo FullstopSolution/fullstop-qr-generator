@@ -1,0 +1,5 @@
+const assert=require('node:assert/strict')
+const read=f=>require('node:fs').readFileSync(f,'utf8')
+const source=read('encoder.js')+'\n'+read('core.js') 
+const run=new Function('assert','read',source+'\nreturn (async()=>{'+"assert.equal(encodeFullstopQr('HELLO').size,21)\n  assert.ok(qr('ഹലോ').includes('<path'))\n  assert.ok(!qr('<script>').includes('<script>'))\n  assert.throws(()=>qr(' '))\n  assert.throws(()=>qr('x'.repeat(513)))"+'})()')
+run(assert,read).then(()=>console.log('Passed'))
