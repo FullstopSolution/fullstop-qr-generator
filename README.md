@@ -1,10 +1,15 @@
-# QR generator
+# Offline QR code generator with SVG export
+
+[![fullstop-qr-generator checks](https://github.com/FullstopSolution/fullstop-qr-generator/actions/workflows/checks.yml/badge.svg)](https://github.com/FullstopSolution/fullstop-qr-generator/actions/workflows/checks.yml)
+
 
 Turn text or a link into a downloadable QR code without sending it to a server.
 
-![QR generator overview](preview.png)
+[Try the online qr code generator](https://www.fullstopsolution.in/tools/qr-code-generator) · [Mobile screenshot](mobile.png) · [Product guides](https://github.com/FullstopSolution/fullstop-documentation)
 
-## Use offline
+![A generated QR code ready to save as SVG](preview.png)
+
+## Quick start offline
 
 Download and extract the project. Open `index.html` in a current browser. No installation or external scripts. If local file restrictions block scripts, run `python3 -m http.server 8080 --bind 127.0.0.1` in the extracted folder and open the loopback site on port 8080.
 
@@ -24,4 +29,4 @@ Run `node test.cjs` with Node 22 or later. [Contact support](https://www.fullsto
 
 ## Related projects
 
-[sha256 calculator](https://github.com/FullstopSolution/fullstop-sha256-calculator) · [privacy tools](https://github.com/FullstopSolution/fullstop-privacy-tools) · [documentation](https://github.com/FullstopSolution/fullstop-documentation)
+[SHA-256 calculator](https://github.com/FullstopSolution/fullstop-sha256-calculator) · [Privacy tools](https://github.com/FullstopSolution/fullstop-privacy-tools) · [Fullstop Solution](https://github.com/FullstopSolution)
